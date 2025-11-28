@@ -1,0 +1,24 @@
+# 1. Dependencias de Node.js
+# Excluye la carpeta 'node_modules' que contiene todas las librerías descargadas.
+/node_modules
+
+# 2. Archivos de Entorno y Secretos
+# ¡CRUCIAL! Excluye el archivo que contiene tus credenciales de base de datos y claves secretas.
+.env
+.env.local
+.env.development
+.env.production
+
+# 3. Archivos de Logs y Temporales
+# Archivos generados automáticamente por Express o el sistema operativo.
+*.log
+/tmp
+/temp
+npm-debug.log*
+yarn-error.log*
+
+# 4. Bases de Datos Locales
+# Si usas una base de datos de archivo (como SQLite) o archivos de datos generados.
+*.sqlite
+*.db
+/data/*.sqlite # o la ruta donde se guarden tus archivos de DB
