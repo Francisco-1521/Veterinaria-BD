@@ -1,0 +1,118 @@
+/* client/src/components/MascotaList.css */
+
+/* Contenedor principal, asegura el ancho. */
+body{
+    background-color: #fcf6ff;
+}
+
+.list-container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px 5px rgba(70, 67, 71, 0.6);
+}
+
+.list-container h2 {
+    font-size: 1.8em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    color: white;
+}
+
+.tittle-container {
+    background-color: #6a1b9a;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* Estilo de la tabla (simple y sin bordes de celdas) */
+.list-container table {
+    width: 100%;
+    border-collapse: collapse; /* Bordes colapsados */
+    text-align: left;
+    font-family: Arial, sans-serif;
+    font-size: 0.9em;
+}
+
+/* Encabezados de columna */
+.list-container thead th {
+    padding: 8px 10px;
+    border-bottom: 2px solid #ccc;
+    font-weight: bold;
+    color: black;
+    /* Para que el texto no se envuelva en la primera imagen */
+    white-space: nowrap; 
+}
+
+/* Celdas de datos */
+.list-container tbody td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #eee; /* Línea de separación sutil */
+    color: #333;
+}
+
+/* Estilo de los botones (simple) */
+.list-container button {
+    padding: 4px 8px;
+    margin-right: 5px;
+    border: 1px solid #999;
+    border-radius: 3px;
+    background-color: #f0f0f0;
+    cursor: pointer;
+    font-size: 0.85em;
+    transition: background-color 0.2s;
+}
+
+.list-container button:hover {
+    background-color: #ddd;
+}
+
+.list-container td button:first-child { /* En la fila normal, el primer botón es 'Editar' */
+    background-color: #1a3b94; /* Azul */
+    color: white;
+    border: none;
+    padding: 5px 20px;
+    border-radius: 8px;
+}
+.list-container td button:first-child:hover {
+    background-color: #0d8bf2;
+}
+
+.list-container td button:last-child { /* En la fila normal, el primer botón es 'Editar' */
+    background-color: #f82222; /* Rojo */
+    color: white;
+    border: none;
+    padding: 5px 20px;
+    border-radius: 8px;
+}
+.list-container td button:last-child:hover {
+    background-color: #ff9c62;
+}
+
+.btn-guardar {
+    margin-bottom: 100px;
+}
+
+
+.editing-row {
+    background-color: #eaeaf8; /* Fondo muy claro para indicar edición */
+    border: none;
+}
+
+.editing-row input,
+.editing-row select {
+    /* Reduce el padding para ahorrar espacio */
+    padding: 3px 5px; 
+    border-radius: 5px;
+    border: none;
+    font-size: 0.9em; 
+    /* Permite que el navegador ajuste el ancho al mínimo necesario */
+    width: 100%; 
+    box-sizing: border-box; /* Asegura que padding no aumente el ancho total */
+    border-color: #9c27b0; /* Morado al enfocar */
+    outline: none;
+    box-shadow: 0 0 0 1px rgba(156, 39, 176, 0.2);
+}
